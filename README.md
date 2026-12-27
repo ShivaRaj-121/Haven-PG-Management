@@ -165,3 +165,4 @@ The provided Compose configuration is for local evaluation. For public deploymen
 The API uses session authentication and CSRF protection. Property and role restrictions are enforced server-side. Rent reminders are in-app notifications. Email, SMS and online payment processing are outside this release.
 
 For a non-Compose production deployment, run `python manage.py createcachetable` after migrations. Production login throttling uses this shared database cache.
+# Haven-PG-Management
