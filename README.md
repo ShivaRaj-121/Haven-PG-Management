@@ -2,6 +2,18 @@
 
 A responsive PG management application built with Django, Django REST Framework, React, JavaScript and MySQL. The application includes property-scoped accounts, room allocations, rent ledgers, complaints, announcements and weekly meal schedules.
 
+## Application preview
+
+The screenshots show the property overview using sample data.
+
+### Desktop
+
+![Haven PG Management desktop overview](docs/previews/soft-system-desktop.png)
+
+### Mobile
+
+<img src="docs/previews/soft-system-mobile.png" alt="Haven PG Management mobile overview with bottom navigation" width="340">
+
 ## Run locally
 
 Requirements are Python 3.12, Node.js 22 or newer, and a running MySQL server. The application reads database settings from the root `.env` file or environment variables. MySQL is the default database engine.
@@ -165,4 +177,5 @@ The provided Compose configuration is for local evaluation. For public deploymen
 The API uses session authentication and CSRF protection. Property and role restrictions are enforced server-side. Rent reminders are in-app notifications. Email, SMS and online payment processing are outside this release.
 
 For a non-Compose production deployment, run `python manage.py createcachetable` after migrations. Production login throttling uses this shared database cache.
+# Haven-PG-Management
 # Haven-PG-Management
