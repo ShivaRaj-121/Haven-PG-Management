@@ -1,0 +1,105 @@
+.management-overview {
+  --overview-line: #d8ded6;
+  --overview-plan: #f0f3ed;
+  font-variant-numeric: tabular-nums;
+}
+
+.management-overview .page-heading {
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.management-overview .page-heading h1 {
+  font: 500 clamp(32px, 3vw, 42px)/1.15 Georgia, 'Times New Roman', serif;
+  letter-spacing: -1.2px;
+}
+
+.management-overview .page-heading p { margin-top: 8px; }
+
+.management-overview .metric-strip {
+  gap: 0;
+  padding: 16px 0;
+  margin-bottom: 24px;
+  border-color: var(--overview-line);
+}
+
+.management-overview .metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 24px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.management-overview .metric:first-child { padding-left: 0; }
+.management-overview .metric small { color: var(--muted); font-size: 13px; }
+.management-overview .metric strong { font-size: clamp(20px, 2vw, 28px); font-weight: 600; letter-spacing: -.5px; }
+.management-overview .metric:hover strong { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+
+.management-overview .overview-announcements {
+  border: 0;
+  border-bottom: 1px solid var(--overview-line);
+  padding: 0 0 16px;
+  margin-bottom: 24px;
+}
+
+.management-overview .overview-announcements-heading h2,
+.management-overview .aside-title h2 { font-size: 18px; font-weight: 600; letter-spacing: 0; }
+.management-overview .overview-notices { gap: 16px 24px; margin-top: 12px; }
+.management-overview .overview-notices strong { font-weight: 600; }
+.management-overview .overview-notices p { margin-top: 4px; }
+
+.management-overview .overview-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 24%);
+  gap: 24px;
+}
+
+.management-overview .room-map .section-heading { margin-bottom: 24px; align-items: center; }
+.management-overview .room-map h2 { font-size: 24px; font-weight: 600; letter-spacing: -.5px; }
+.management-overview .plan-legend { gap: 16px; margin-top: 8px; }
+.management-overview .floor-section { margin-bottom: 24px; }
+.management-overview .floor-heading { gap: 8px; margin-bottom: 12px; }
+.management-overview .floor-number { color: var(--muted); }
+
+.management-overview .floor-heading strong { font-size: 16px; font-weight: 600; }
+.management-overview .floor-count { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.management-overview .room-grid { gap: 12px; }
+.management-overview .room-tile { padding: 16px; border-color: var(--overview-line); }
+.management-overview .room-tile-top strong { font-size: 16px; font-weight: 600; letter-spacing: 0; }
+.management-overview .room-tile-top svg { color: var(--muted); }
+.management-overview .room-plan {
+  height: 80px;
+  margin: 12px 0;
+  padding: 8px;
+  background: var(--overview-plan);
+  border-radius: 4px;
+}
+
+.management-overview .plan-window { stroke: var(--overview-plan); }
+.management-overview .room-tile-bottom { align-items: flex-start; gap: 8px; padding-top: 8px; }
+.management-overview .room-tile-bottom span { color: var(--ink); font-size: 13px; }
+.management-overview .room-tile-bottom small { font-size: 12px; }
+.management-overview .operations-aside { padding-left: 24px; }
+.management-overview .activity-item { padding: 12px 0; }
+
+@media (max-width: 1000px) {
+  .management-overview .overview-grid { grid-template-columns: minmax(0, 1fr); }
+  .management-overview .operations-aside { border-left: 0; border-top: 1px solid var(--overview-line); padding: 16px 0 0; }
+}
+
+@media (max-width: 680px) {
+  .management-overview .page-heading { align-items: flex-start; }
+  .management-overview .metric-strip { gap: 16px 0; }
+  .management-overview .metric { padding: 0 12px; }
+  .management-overview .metric:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .management-overview .room-map .section-heading { margin-bottom: 16px; }
+  .management-overview .room-tile { padding: 12px; }
+  .management-overview .room-tile-bottom { flex-wrap: wrap; }
+}
+
+@media (max-width: 480px) {
+  .management-overview .room-grid { grid-template-columns: minmax(0, 1fr); }
+}

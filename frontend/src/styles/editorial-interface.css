@@ -1,0 +1,177 @@
+:root {
+  color-scheme: light;
+  --canvas: #f1efe5;
+  --paper: #faf8f0;
+  --surface: #e8e4d5;
+  --raised: #f2efe2;
+  --hover: #e3decb;
+  --line: #d4cfbb;
+  --ink: #272619;
+  --muted: #605e4b;
+  --green: #575335;
+  --green-dark: #454128;
+  --on-accent: #faf8ed;
+  --serif: Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  background: var(--canvas);
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline-color: #766347;
+}
+
+.sidebar { background: var(--surface); border-color: var(--line); padding: 24px 16px; }
+.topbar { background: var(--canvas); border-color: var(--line); min-height: 64px; }
+.brand-mark { color: var(--green); }
+.brand-text strong { color: var(--ink); font: 500 26px/1.1 var(--serif); letter-spacing: -.8px; }
+.brand-text small { color: var(--muted); letter-spacing: .6px; }
+.sidebar .brand-text strong { font: 500 20px/1.2 var(--serif); letter-spacing: -.4px; }
+.sidebar-settings { color: var(--muted); border-color: var(--line); }
+.sidebar-settings:hover, .nav-link:hover, .icon-button:hover, .password-toggle:hover { background: var(--hover); }
+.nav-link { color: var(--muted); }
+.nav-link.active { background: #d9d5bd; color: var(--green-dark); font-weight: 600; }
+.crumb-divider { color: var(--muted); }
+.avatar, .member-initials { background: var(--surface); color: var(--green-dark); }
+.account-menu, .modal { background: var(--paper); border-color: var(--line); box-shadow: 0 12px 32px #3d342522; }
+.account-menu button:hover { background: var(--hover); }
+.modal-backdrop, .mobile-scrim { background: #28241766; }
+.app-footer { border-color: var(--line); }
+
+a, .inline-link, .text-button, .sidebar-settings, .personal-room { color: var(--green); }
+.primary, .toast { background: var(--green); color: var(--on-accent); }
+.primary:hover { background: var(--green-dark); }
+.secondary, .select-wrap select, .ledger-filter select { background: var(--paper); color: var(--ink); border-color: var(--line); }
+.secondary:hover, .room-tile:hover { background: var(--hover); border-color: #aaa185; }
+.icon-button, .password-toggle { color: var(--muted); }
+.notification-link i { background: #866f54; }
+.dialog-form input, .dialog-form select, .dialog-form textarea, .login-form input,
+.search-input, .filter-row select { background: var(--paper); color: var(--ink); border-color: var(--line); }
+input::placeholder, textarea::placeholder { color: var(--muted); }
+.form-error, .connection-banner { background: #f2ded4; border-color: #d8b5a5; color: #803d2c; }
+.toast-error { background: #793e2e; color: #fff6ed; }
+.reset-success { background: #e0e4cd; color: #414c2c; }
+.danger { color: #843d2e; }
+.status { color: #4f5040; background: #e5e2d2; }
+.status-sent, .status-soon { color: #6e4c20; background: #eee0bf; }
+.status-solved { color: #3e5333; background: #dce5d0; }
+.status-declined { color: #803d2c; background: #f2ded4; }
+.response-note { border-color: #866f54; }
+
+.page-heading h1, .login-story h1, .not-found h1, .login-form h2,
+.management-overview .page-heading h1 {
+  font: 400 clamp(32px, 3vw, 44px)/1.12 var(--serif);
+  letter-spacing: -1.4px;
+  color: var(--ink);
+}
+h2, .management-overview .room-map h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -.5px;
+}
+.content { padding: 32px; }
+.page-heading { margin-bottom: 24px; }
+.page-heading p { color: var(--muted); }
+.record-list, .meal-table, .ledger-summary, .ledger-entry, .data-row, .detail-row,
+.flat-section, .member-section, .meal-table-head, .meal-table-row { border-color: var(--line); }
+.record, .activity-item, .ledger-entry, .room-tile-bottom { border-color: var(--line); }
+.record, .flat-section, .member-section { color: var(--ink); }
+.meal-table-head { color: var(--muted); }
+
+.management-overview { --overview-line: var(--line); --overview-plan: var(--surface); }
+.management-overview .metric-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  padding: 20px 0;
+  border-block: 1px solid var(--line);
+  margin-bottom: 24px;
+}
+.management-overview .metric {
+  min-height: 64px;
+  padding: 0 24px;
+  border: 0;
+  border-left: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  gap: 8px;
+}
+.management-overview .metric:first-child { padding-left: 0; border-left: 0; }
+.management-overview .metric strong { color: var(--ink); font: 400 34px/1 var(--serif); letter-spacing: -1px; }
+.management-overview .metric:hover strong { color: var(--green); }
+.overview-announcements, .management-overview .room-map, .management-overview .operations-aside {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+}
+.management-overview .overview-announcements {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+}
+.overview-announcements, .management-overview .overview-announcements { margin-bottom: 24px; }
+.management-overview .overview-announcements-heading h2, .management-overview .aside-title h2,
+.management-overview .room-map h2 { font: 400 24px/1.2 var(--serif); color: var(--ink); }
+.management-overview .overview-grid { grid-template-columns: minmax(190px, 26%) minmax(0, 1fr); gap: 16px; }
+.management-overview .overview-grid > .room-map { grid-column: 2; grid-row: 1; }
+.management-overview .overview-grid > .operations-aside { grid-column: 1; grid-row: 1; }
+.management-overview .operations-aside { min-width: 0; }
+.management-overview .room-map .section-heading { margin-bottom: 24px; }
+.management-overview .room-grid { gap: 12px; }
+.management-overview .room-tile, .room-tile { background: var(--raised); border-color: var(--line); }
+.management-overview .room-tile { padding: 16px; }
+.management-overview .room-tile:hover, .room-tile:hover { background: var(--hover); border-color: #aaa185; }
+.management-overview .room-plan, .room-plan { background: var(--surface); border-radius: 6px; }
+.management-overview .plan-window, .plan-window { stroke: var(--surface); }
+.plan-wall, .plan-door { stroke: #726c4d; }
+.plan-bed-filled { fill: #a7a27a; stroke: #575335; }
+.plan-bed-open { fill: var(--surface); stroke: #807b63; }
+.plan-pillow { fill: #d2ccaa; }
+.plan-bed-open .plan-pillow { fill: var(--surface); }
+.plan-more { fill: var(--muted); }
+.legend-occupied { background: #a7a27a; border-color: #575335 !important; }
+.legend-available { background: var(--surface); border-color: #807b63 !important; }
+.room-tile-bottom span, .management-overview .room-tile-bottom span { color: var(--ink); }
+.room-tile-bottom small, .management-overview .room-tile-top svg { color: var(--muted); }
+.overview-announcements-heading, .aside-title { color: var(--ink); }
+.management-overview .activity-item { border-color: var(--line); }
+
+.personal-grid > .flat-section, .resident-meals {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+}
+.personal-grid { gap: 16px; margin-bottom: 16px; }
+.personal-grid > .flat-section { margin: 0; }
+.resident-meals { margin: 0 0 16px; }
+.login-page, .auth-panel { background: var(--canvas); }
+.login-visual { background: var(--surface); border-color: var(--line); }
+.login-art { background: #e1dac2; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.login-art .building-illustration { width: min(100%, 600px); }
+.login-story p { color: var(--muted); }
+.login-form h2 { margin-bottom: 0; }
+.login-form .secondary { color: var(--ink); }
+.logo-preview { background: var(--surface); }
+
+@media (max-width: 1100px) {
+  .management-overview .overview-grid { grid-template-columns: minmax(0, 1fr); }
+  .management-overview .overview-grid > .operations-aside,
+  .management-overview .overview-grid > .room-map { grid-column: auto; grid-row: auto; }
+  .content { padding: 24px; }
+}
+@media (max-width: 680px) {
+  .content { padding: 16px; }
+  .management-overview .metric-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0; border: 0; }
+  .management-overview .metric, .management-overview .metric:first-child,
+  .management-overview .metric:nth-child(odd) {
+    min-height: 84px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper);
+  }
+  .management-overview .metric strong { font-size: 26px; }
+  .overview-announcements, .management-overview .room-map, .management-overview .operations-aside,
+  .personal-grid > .flat-section, .resident-meals { padding: 16px; }
+  .management-overview .overview-announcements { padding: 16px; }
+  .registration-page .login-art { padding: 0; border: 0; background: transparent; }
+  .page-heading h1, .management-overview .page-heading h1 { font-size: 32px; }
+}
